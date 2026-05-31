@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "emailrarse",
+        "uuid": 10695552,
+        "checksum": "k49iet"
+    },
+    "settings": {
+        "retries": 2,
+        "enabled": true,
+        "mode": "staging"
+    }
+}
